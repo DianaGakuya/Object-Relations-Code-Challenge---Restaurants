@@ -1,3 +1,4 @@
+import utils.session
 from review import Review  
 
 class Customer:
